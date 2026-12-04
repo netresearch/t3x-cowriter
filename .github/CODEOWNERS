@@ -5,17 +5,17 @@
 # These owners will be requested for review when someone opens a pull request.
 
 # Default owners for everything in the repo
-* @netresearch/typo3
+* @lufox-digital/typo3
 
 # PHP backend code
-/Classes/ @netresearch/typo3
-/Configuration/ @netresearch/typo3
+/Classes/ @lufox-digital/typo3
+/Configuration/ @lufox-digital/typo3
 
 # JavaScript/CKEditor integration
-/Resources/Public/JavaScript/ @netresearch/typo3
+/Resources/Public/JavaScript/ @lufox-digital/typo3
 
 # CI/CD workflows
-/.github/ @netresearch/typo3
+/.github/ @lufox-digital/typo3
 
 # Documentation
-/Documentation/ @netresearch/typo3
+/Documentation/ @lufox-digital/typo3

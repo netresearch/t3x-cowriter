@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   extended:
-    uses: netresearch/typo3-ci-workflows/.github/workflows/extended-testing.yml@main
+    uses: lufox-digital/typo3-ci-workflows/.github/workflows/extended-testing.yml@main
     permissions:
       contents: read
     with:
