@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 <!-- FOR AI AGENTS - Human readability is a side effect, not a goal -->
 <!-- Managed by agent: keep sections and order; edit content, not structure -->
 <!-- Last updated: 2026-08-19 | Last verified: 2026-08-19 -->
@@ -56,11 +56,11 @@ make up                      # Start DDEV + install TYPO3 v13/v14 + render docs 
 make urls                    # Show access URLs
 ```
 
-**CI is authoritative** — verify fixes pass in GitHub Actions before merging. The matrix (PHP 8.2–8.6 × TYPO3 ^13.4/^14.3) runs via the shared reusable workflows in `netresearch/typo3-ci-workflows`.
+**CI is authoritative** — verify fixes pass in GitHub Actions before merging. The matrix (PHP 8.2–8.6 × TYPO3 ^13.4/^14.3) runs via the shared reusable workflows in `lufox-digital/typo3-ci-workflows`.
 
 ## CI/CD Workflows
 
-All files in `.github/workflows/` are thin callers of `netresearch/typo3-ci-workflows` and `netresearch/.github` reusables:
+All files in `.github/workflows/` are thin callers of `lufox-digital/typo3-ci-workflows` and `lufox-digital/.github` reusables:
 
 | File | Purpose |
 |------|---------|

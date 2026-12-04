@@ -1,9 +1,9 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # AI Cowriter for TYPO3
 
 <!-- CI/Quality -->
-[![CI](https://github.com/netresearch/t3x-cowriter/actions/workflows/ci.yml/badge.svg)](https://github.com/netresearch/t3x-cowriter/actions/workflows/ci.yml)
+[![CI](https://github.com/lufox-digital/t3x-cowriter/actions/workflows/ci.yml/badge.svg)](https://github.com/lufox-digital/t3x-cowriter/actions/workflows/ci.yml)
 [![codecov](https://codecov.io/gh/netresearch/t3x-cowriter/graph/badge.svg)](https://codecov.io/gh/netresearch/t3x-cowriter)
 
 <!-- Security -->
@@ -17,7 +17,7 @@
 [![TYPO3 v13](https://img.shields.io/badge/TYPO3-v13-orange.svg)](https://typo3.org/)
 [![TYPO3 v14](https://img.shields.io/badge/TYPO3-v14-orange.svg)](https://typo3.org/)
 [![License: GPL v3](https://img.shields.io/badge/License-GPL_v3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0.en.html)
-[![Latest Release](https://img.shields.io/github/v/release/netresearch/t3x-cowriter)](https://github.com/netresearch/t3x-cowriter/releases)
+[![Latest Release](https://img.shields.io/github/v/release/lufox-digital/t3x-cowriter)](https://github.com/lufox-digital/t3x-cowriter/releases)
 [![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-3.0-4baaaa.svg)](CODE_OF_CONDUCT.md)
 
 <!-- TYPO3 TER -->
@@ -37,9 +37,9 @@ AI-powered content assistant for TYPO3 CKEditor - write better content with help
 - **Task-based dialog**: Select from predefined tasks (Improve, Summarize, Extend, Fix Grammar, Translate) with result preview before inserting
 - **Vision / Alt Text**: Analyze images and generate descriptive alt text via the CKEditor toolbar
 - **Translation**: Translate selected text into 10+ languages directly from the toolbar dropdown
-- **Image generation** (off by default): Describe an image, an OpenAI image model generates it via nr-llm, and it is stored in the editor's upload folder and inserted. Switch it on with the extension setting `image.enable`; `image.model` chooses the model. Requires the image plugin of [netresearch/rte-ckeditor-image](https://github.com/netresearch/t3x-rte_ckeditor_image) in the editor configuration. File fields such as the images of a content element get a "Generate image" button too, which adds the stored file to the field as a new file reference
+- **Image generation** (off by default): Describe an image, an OpenAI image model generates it via nr-llm, and it is stored in the editor's upload folder and inserted. Switch it on with the extension setting `image.enable`; `image.model` chooses the model. Requires the image plugin of [netresearch/rte-ckeditor-image](https://github.com/lufox-digital/t3x-rte_ckeditor_image) in the editor configuration. File fields such as the images of a content element get a "Generate image" button too, which adds the stored file to the field as a new file reference
 - **Present as tabs or accordion** (off by default): A button next to the rich text of a text element cuts the saved text into sections, at its headings or, without headings, as the language model proposes, and after a preview creates a new Tabs or Accordion element of [bootstrap_package](https://github.com/benjaminkott/bootstrap_package) directly after the original, with one item per section, hidden; one more click shows it and hides the original (not offered for an original with translations or a connected translation). The original element is not changed until then. Switch it on with the extension setting `presentation.enable`
-- **Audience variant** (off by default): A button next to the rich text of a text element lets the editor choose an audience (and a tone of voice) from the operator's nr-llm prompt snippets; the language model rewrites the saved header and text for it, and after the editor reviewed the proposal a copy with that text is created directly after the original, hidden. With [contexts](https://github.com/netresearch/t3x-contexts) installed (optional) the editor gives the copy a context, so it is shown only while that context is active, and one more click shows it and hides the original in that context; without it the copy stays hidden and the editor is told. Switch it on with the extension setting `variant.enable`
+- **Audience variant** (off by default): A button next to the rich text of a text element lets the editor choose an audience (and a tone of voice) from the operator's nr-llm prompt snippets; the language model rewrites the saved header and text for it, and after the editor reviewed the proposal a copy with that text is created directly after the original, hidden. With [contexts](https://github.com/lufox-digital/t3x-contexts) installed (optional) the editor gives the copy a context, so it is shown only while that context is active, and one more click shows it and hides the original in that context; without it the copy stays hidden and the editor is told. Switch it on with the extension setting `variant.enable`
 - **Inline suggestions** (off by default): While an editor types at the end of a paragraph, the language model proposes how the sentence goes on; the proposal appears as grey text after the cursor, Tab inserts it, any other key discards it. Switch it on with the extension setting `inlineSuggestions.enable`; each editor can switch it off with a toolbar button. Every suggestion counts against the editor's nr-llm budget
 - **Field suggestions**: A light bulb button next to plain text fields asks the language model for alternative values, written for the field's purpose and kept within its length limit: page title, navigation title, subtitle, abstract, SEO title, description, keywords, Open Graph and X (Twitter) title and description, URL segment, and the header and subheader of content elements. The extension setting `fieldSuggestions.fields` changes the list. **Suggest values for all fields with AI** in the document header reviews all those fields of a record in one request and shows a table of suggestions, each with its reason; the editor checks the values to apply, can edit them, and saves the record himself
 - **Prompt Templates**: Load reusable prompt presets from the backend for consistent content generation
@@ -58,7 +58,7 @@ AI-powered content assistant for TYPO3 CKEditor - write better content with help
 
 - PHP 8.2+
 - TYPO3 v13.4 LTS or v14.3 LTS
-- [netresearch/nr-llm](https://github.com/netresearch/t3x-nr-llm) 0.43.9 or later, up to 0.55 (LLM provider abstraction)
+- [netresearch/nr-llm](https://github.com/lufox-digital/t3x-nr-llm) 0.43.9 or later, up to 0.55 (LLM provider abstraction)
 
 ## Installation
 
@@ -230,6 +230,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.
 
 ## Contact
 
-[Netresearch DTT GmbH](https://www.netresearch.de/) - Your TYPO3 and eCommerce experts.
+[Lufox Digital GmbH](https://www.lufox.de/) - Your TYPO3 and eCommerce experts.
 
-> [Twitter](https://twitter.com/netresearch) | [LinkedIn](https://www.linkedin.com/company/netresearch/) | [GitHub](https://github.com/netresearch)
+> [Twitter](https://twitter.com/netresearch) | [LinkedIn](https://www.linkedin.com/company/netresearch/) | [GitHub](https://github.com/lufox-digital)

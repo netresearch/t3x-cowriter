@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 
 # Ollama for local LLM inference
 # Configure model via OLLAMA_MODEL env var (default: qwen3:0.6b)
