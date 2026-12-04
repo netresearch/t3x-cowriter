@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
@@ -9,9 +9,9 @@ $EM_CONF[$_EXTKEY] = [
     'title'          => 'AI Cowriter',
     'description'    => 'AI assistant in CKEditor that helps editors write page content.',
     'category'       => 'be',
-    'author'         => 'Team der Netresearch DTT GmbH',
+    'author'         => 'Team der Lufox Digital GmbH',
     'author_email'   => '',
-    'author_company' => 'Netresearch DTT GmbH',
+    'author_company' => 'Lufox Digital GmbH',
     'version'        => '3.28.11',
     'state'          => 'stable',
     'constraints'    => [

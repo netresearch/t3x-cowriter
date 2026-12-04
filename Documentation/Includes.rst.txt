@@ -1,8 +1,8 @@
 .. SPDX-License-Identifier: GPL-3.0-or-later
-.. SPDX-FileCopyrightText: Netresearch DTT GmbH
+.. SPDX-FileCopyrightText: Lufox Digital GmbH
 
 ..  This file is included in all documentation files to provide common definitions.
 
 ..  |extension_key| replace:: t3_cowriter
 ..  |extension_name| replace:: AI Cowriter
-..  |vendor| replace:: Netresearch
+..  |vendor| replace:: Lufox

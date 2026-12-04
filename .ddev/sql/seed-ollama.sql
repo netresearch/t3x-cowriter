@@ -1,5 +1,5 @@
 -- SPDX-License-Identifier: GPL-3.0-or-later
--- SPDX-FileCopyrightText: Netresearch DTT GmbH
+-- SPDX-FileCopyrightText: Lufox Digital GmbH
 
 -- Seed data for local Ollama LLM development with t3x-cowriter
 -- This creates a pre-configured Ollama provider, models, and sample configurations

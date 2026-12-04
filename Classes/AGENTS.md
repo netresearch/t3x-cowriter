@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 <!-- Managed by agent: keep sections and order; edit content, not structure. Last updated: 2026-08-19 -->
 
 # AGENTS.md - Classes (PHP Backend)
@@ -279,7 +279,7 @@ public function completeAction($request)
 
 1. **AJAX routing:** Routes live in `../Configuration/Backend/AjaxRoutes.php`; a 403 usually means no backend login
 2. **DI failures:** Check `../Configuration/Services.yaml` (interface aliases are explicit)
-3. **LLM behavior:** Read the nr-llm extension (https://github.com/netresearch/t3x-nr-llm) — configuration chain is provider → model → configuration
+3. **LLM behavior:** Read the nr-llm extension (https://github.com/lufox-digital/t3x-nr-llm) — configuration chain is provider → model → configuration
 4. **Setup errors:** `DiagnosticService::runFirst()` names the first broken instance-wide setup step; the message links the overview module (`cowriter_status`)
 
 ## Related

@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 #
 # The Vitest suite with the vitest project "ckeditor", which runs the plugin in
 # the CKEditor 5 build TYPO3 ships (EXT:rte_ckeditor) and in the image plugin

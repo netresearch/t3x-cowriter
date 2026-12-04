@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 
 # Uncomment to use the cowriter RTE preset as default for all RTE fields.
 # Alternatively, add the cowriter CKEditor plugin to your existing preset.

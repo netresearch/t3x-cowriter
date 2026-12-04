@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Security Policy
 
 ## Supported Versions
@@ -20,7 +20,7 @@ vulnerability, please report it responsibly.
 **DO NOT** create a public GitHub issue for security vulnerabilities.
 
 Instead, please report security vulnerabilities privately through
-**[GitHub Security Advisories](https://github.com/netresearch/t3x-cowriter/security/advisories/new)**
+**[GitHub Security Advisories](https://github.com/lufox-digital/t3x-cowriter/security/advisories/new)**
 
 Include the following information:
 - Type of vulnerability

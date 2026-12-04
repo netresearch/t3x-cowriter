@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Contributing to AI Cowriter
 
 Thank you for your interest in contributing to AI Cowriter for TYPO3!
@@ -13,7 +13,7 @@ By participating, you are expected to uphold this code.
 
 ### Reporting Bugs
 
-1. Check if the bug has already been reported in [Issues](https://github.com/netresearch/t3x-cowriter/issues)
+1. Check if the bug has already been reported in [Issues](https://github.com/lufox-digital/t3x-cowriter/issues)
 2. If not, create a new issue with:
    - Clear, descriptive title
    - Steps to reproduce
@@ -82,19 +82,19 @@ Use [Conventional Commits](https://www.conventionalcommits.org/):
 
 ## Governance and policies
 
-This extension follows the organisation-wide Netresearch policies:
+This extension follows the organisation-wide Lufox policies:
 
-- [Governance](https://github.com/netresearch/.github/blob/main/GOVERNANCE.md):
+- [Governance](https://github.com/lufox-digital/.github/blob/main/GOVERNANCE.md):
   ownership, roles, how decisions are made and conflicts resolved.
-- [Roadmap](https://github.com/netresearch/.github/blob/main/ROADMAP.md):
+- [Roadmap](https://github.com/lufox-digital/.github/blob/main/ROADMAP.md):
   planned and excluded work for the next twelve months.
-- [Handling of dependency and code analysis findings](https://github.com/netresearch/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings):
+- [Handling of dependency and code analysis findings](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings):
   which vulnerability, licence and static-analysis findings must be fixed,
   by when, and how exceptions are recorded.
-- [Secret management](https://github.com/netresearch/.github/blob/main/SECURITY.md#secret-management):
+- [Secret management](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#secret-management):
   where CI and release credentials are stored, who may use them, how
   committed secrets are detected, and when secrets are rotated.
-- [Access roster](https://github.com/netresearch/.github/blob/main/docs/access-roster.md):
+- [Access roster](https://github.com/lufox-digital/.github/blob/main/docs/access-roster.md):
   the people and teams with administrative or write access to this
   repository.
 
@@ -124,7 +124,7 @@ Checks that run on every pull request in this repository:
 ## Security
 
 Report vulnerabilities privately through
-[GitHub Security Advisories](https://github.com/netresearch/t3x-cowriter/security/advisories/new),
+[GitHub Security Advisories](https://github.com/lufox-digital/t3x-cowriter/security/advisories/new),
 not in a public issue.
 
 The security expectations, threat model and controls of the extension are in
@@ -134,7 +134,7 @@ updates that document.
 
 ## Questions?
 
-Open an issue or contact the maintainers via [GitHub Issues](https://github.com/netresearch/t3x-cowriter/issues).
+Open an issue or contact the maintainers via [GitHub Issues](https://github.com/lufox-digital/t3x-cowriter/issues).
 
 ## Commit Signing
 

@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Security assurance
 
 What users of t3_cowriter can and cannot expect in terms of security, and the argument for it: threat model, trust boundaries, the design principles applied, and how common weaknesses are countered. Every claim names the file that implements it. Components, AJAX routes and data flow: `docs/ARCHITECTURE.md`. Vulnerability reporting: `SECURITY.md`.
